@@ -45,9 +45,15 @@ np.savetxt("python/coff.csv",h, fmt="%f", delimiter= ",") #float values
 np.savetxt("python/coffq115.csv",hq15, fmt="%f", delimiter= ",") #Q1.15 format
 
 with open("python/coeffhex.vh", "w") as f: #hex as parameters for RTL  
-    for i, val in enumerate(hhex):
-        f.write(f"localparam COEFF_{i} = 16'h{val};\n")
+    f.write("localparam  logic signed [WL-1:0] coeff[0:M-1] = '{") #.sv localparam array
+    for i,val in enumerate(hhex):
+        f.write(f"16'h{val}")
+        if (i<M-1):
+            f.write(", ")
+        else:
+            f.write(" };") 
 
+        
 
 ### Freq response plot ###
 freqs, H = signal.freqz(h, worN=512) #worN freq points between 0 and pi values

@@ -1,16 +1,1 @@
-localparam COEFF_0 = 16'hFFD6;
-localparam COEFF_1 = 16'hFF4F;
-localparam COEFF_2 = 16'hFE6A;
-localparam COEFF_3 = 16'hFEA0;
-localparam COEFF_4 = 16'h029D;
-localparam COEFF_5 = 16'h0B91;
-localparam COEFF_6 = 16'h16D6;
-localparam COEFF_7 = 16'h1ECD;
-localparam COEFF_8 = 16'h1ECD;
-localparam COEFF_9 = 16'h16D6;
-localparam COEFF_10 = 16'h0B91;
-localparam COEFF_11 = 16'h029D;
-localparam COEFF_12 = 16'hFEA0;
-localparam COEFF_13 = 16'hFE6A;
-localparam COEFF_14 = 16'hFF4F;
-localparam COEFF_15 = 16'hFFD6;
+localparam  logic signed [WL-1:0] coeff[0:M-1] = '{16'hFFD6, 16'hFF4F, 16'hFE6A, 16'hFEA0, 16'h029D, 16'h0B91, 16'h16D6, 16'h1ECD, 16'h1ECD, 16'h16D6, 16'h0B91, 16'h029D, 16'hFEA0, 16'hFE6A, 16'hFF4F, 16'hFFD6 };
